@@ -3,54 +3,219 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VESPER</title>
+    <title>VESPER — Calming Light &amp; Chime Puzzles</title>
+    <meta name="description" content="Pull back gently and let light sing across still water. 28 handcrafted floating sanctuaries across 5 serene worlds. 4 free, one-time $2.99 unlock, zero ads, zero data collected." />
+    <meta property="og:title" content="VESPER — Calming Light & Chime Puzzles" />
+    <meta property="og:description" content="Pull back gently and let light sing across still water. 4 free sanctuaries · One-time $2.99 unlock · Zero ads · Zero data collected." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jd160231.github.io/vesper-site/" />
+    <meta property="og:image" content="https://jd160231.github.io/vesper-site/images/social-preview-1200x630.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="VESPER — Calming Light & Chime Puzzles" />
+    <meta name="twitter:description" content="Pull back gently and let light sing across still water. 4 free sanctuaries · Zero ads · Zero subscriptions." />
+    <meta name="twitter:image" content="https://jd160231.github.io/vesper-site/images/social-preview-1200x630.png" />
     <style>
+      :root {
+        --ink: #fffbf4;
+        --muted: rgba(255, 249, 240, 0.8);
+        --gold: #fae2b0;
+        --card: rgba(24, 26, 44, 0.72);
+        --border: rgba(255, 248, 238, 0.18);
+      }
+      * { box-sizing: border-box; }
       body {
         margin: 0;
         min-height: 100vh;
         font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif;
-        color: #fffbf4;
-        background: linear-gradient(180deg, #4a5f8a 0%, #c8969e 55%, #f5d8b8 100%);
+        color: var(--ink);
+        background: linear-gradient(180deg, #433a64 0%, #6d587c 38%, #c68d89 74%, #f0c28f 100%);
+        padding: 3rem 1.25rem 4rem;
+      }
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+      }
+      .hero {
+        text-align: center;
+        padding: 2.8rem 2rem;
+        border-radius: 32px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        backdrop-filter: blur(20px);
+        box-shadow: 0 28px 70px rgba(18, 16, 36, 0.35);
+      }
+      .emblem { font-size: 2rem; color: var(--gold); margin-bottom: 0.5rem; }
+      h1 {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-weight: 400;
+        font-size: clamp(2.3rem, 6vw, 3.4rem);
+        letter-spacing: 0.28em;
+        padding-left: 0.28em;
+        margin: 0 0 0.9rem;
+      }
+      .lead {
+        max-width: 560px;
+        margin: 0 auto 1.6rem;
+        font-size: 1.12rem;
+        line-height: 1.65;
+        color: var(--muted);
+      }
+      .badges {
         display: flex;
+        flex-wrap: wrap;
+        gap: 0.7rem;
+        justify-content: center;
+        margin-bottom: 1.9rem;
+      }
+      .badge {
+        font-size: 0.84rem;
+        padding: 0.42rem 0.95rem;
+        border-radius: 999px;
+        background: rgba(255, 250, 240, 0.09);
+        border: 1px solid rgba(255, 248, 238, 0.16);
+        color: var(--gold);
+        letter-spacing: 0.03em;
+      }
+      .cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.9rem;
+        justify-content: center;
+      }
+      .btn {
+        display: inline-flex;
         align-items: center;
         justify-content: center;
-        padding: 2rem 1rem;
-      }
-      main {
-        max-width: 460px;
-        width: 100%;
-        text-align: center;
-        padding: 2.6rem 2rem;
-        border-radius: 30px;
-        background: rgba(24, 28, 46, 0.78);
-        border: 1px solid rgba(255, 248, 240, 0.22);
-        backdrop-filter: blur(18px);
-      }
-      .emblem { font-size: 1.8rem; color: #fae2b0; margin-bottom: 0.6rem; }
-      h1 { font-family: Georgia, serif; font-weight: 400; letter-spacing: 0.28em; padding-left: 0.28em; margin: 0 0 0.8rem; }
-      p { color: rgba(255, 250, 244, 0.86); line-height: 1.6; margin-bottom: 1.6rem; }
-      .links { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-      a {
-        color: #fae2b0;
-        text-decoration: none;
-        padding: 0.6rem 1.25rem;
+        padding: 0.85rem 1.6rem;
         border-radius: 999px;
-        border: 1px solid rgba(250, 226, 176, 0.45);
-        background: rgba(250, 226, 176, 0.12);
-        font-size: 0.88rem;
-        letter-spacing: 0.06em;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.95rem;
+        letter-spacing: 0.04em;
+        transition: transform 0.18s ease, background 0.18s ease;
       }
+      .btn:hover { transform: translateY(-2px); }
+      .btn.primary {
+        background: linear-gradient(135deg, #fbe4b4, #ebb87a);
+        color: #211c32;
+      }
+      .btn.secondary {
+        color: var(--gold);
+        border: 1px solid rgba(250, 226, 176, 0.42);
+        background: rgba(250, 226, 176, 0.1);
+      }
+      .gallery {
+        margin-top: 2.4rem;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1rem;
+      }
+      @media (max-width: 780px) {
+        .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      .shot {
+        border-radius: 22px;
+        overflow: hidden;
+        border: 1px solid var(--border);
+        background: rgba(20, 22, 38, 0.4);
+        box-shadow: 0 18px 40px rgba(18, 16, 36, 0.28);
+      }
+      .shot img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .features {
+        margin-top: 2.2rem;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+      }
+      @media (max-width: 720px) {
+        .features { grid-template-columns: 1fr; }
+      }
+      .feat {
+        padding: 1.5rem 1.4rem;
+        border-radius: 24px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        backdrop-filter: blur(16px);
+      }
+      .feat h2 {
+        font-family: Georgia, serif;
+        font-weight: 400;
+        font-size: 1.12rem;
+        color: var(--gold);
+        margin: 0 0 0.5rem;
+      }
+      .feat p {
+        margin: 0;
+        font-size: 0.94rem;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+      footer {
+        margin-top: 2.6rem;
+        text-align: center;
+        font-size: 0.88rem;
+        color: rgba(255, 250, 244, 0.82);
+      }
+      footer a { color: var(--ink); text-decoration: underline; margin: 0 0.7rem; }
     </style>
   </head>
   <body>
-    <main>
-      <div class="emblem">◇</div>
-      <h1>VESPER</h1>
-      <p>A calm light-and-sound puzzle sanctuary. Zero ads, zero subscriptions, zero data collected.</p>
-      <div class="links">
-        <a href="./support.html">Support</a>
-        <a href="./privacy.html">Privacy Policy</a>
-      </div>
-    </main>
+    <div class="wrap">
+      <section class="hero">
+        <div class="emblem" aria-hidden="true">◇</div>
+        <h1>VESPER</h1>
+        <p class="lead">
+          Pull back gently and release a luminous chime across still water.
+          Bank light off crystal mirrors, curve around golden gravity orbs, and awaken harmonic bells across 28 floating sanctuaries.
+        </p>
+        <div class="badges">
+          <span class="badge">4 Free Sanctuaries</span>
+          <span class="badge">$2.99 One-Time Unlock</span>
+          <span class="badge">Zero Ads · Zero Subscriptions</span>
+          <span class="badge">100% Offline · Data Not Collected</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="https://apps.apple.com/app/id6846273230">Download on the App Store</a>
+          <a class="btn secondary" href="./support.html">How to Play &amp; Support</a>
+          <a class="btn secondary" href="./privacy.html">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="gallery" aria-label="VESPER Gameplay Screenshots">
+        <figure class="shot" style="margin:0"><img src="./images/vesper-2.png" alt="VESPER sunlit sanctuary with crystal mirrors and three glowing bells" loading="lazy" /></figure>
+        <figure class="shot" style="margin:0"><img src="./images/vesper-4.png" alt="VESPER glowing chime reflecting off a rose prism" loading="lazy" /></figure>
+        <figure class="shot" style="margin:0"><img src="./images/vesper-1.png" alt="VESPER twilight sanctuary with glowing gravity orb and mirror" loading="lazy" /></figure>
+        <figure class="shot" style="margin:0"><img src="./images/vesper-3.png" alt="VESPER twilight reflecting pool with orbital light path" loading="lazy" /></figure>
+      </section>
+
+      <section class="features">
+        <article class="feat">
+          <h2>Four Soothing Voices</h2>
+          <p>Switch anytime between Crystal, Harp, Singing Bowl, and Marimba. Every reflection and awakened bell plays a gentle harmonic note.</p>
+        </article>
+        <article class="feat">
+          <h2>Five Serene Worlds</h2>
+          <p>Journey through 28 handcrafted levels across Dawn, Mist, Amber, Twilight, and Aurora—with calm golden hints whenever you want a nudge.</p>
+        </article>
+        <article class="feat">
+          <h2>Built for Quiet Focus</h2>
+          <p>No timers, no game-overs, no accounts, no ads, and zero data collection. Works completely offline wherever you need a quiet moment.</p>
+        </article>
+      </section>
+
+      <footer>
+        <p>
+          &copy; 2026 John Fletcher ·
+          <a href="./support.html">Support</a>
+          <a href="./privacy.html">Privacy Policy</a>
+        </p>
+      </footer>
+    </div>
   </body>
 </html>
